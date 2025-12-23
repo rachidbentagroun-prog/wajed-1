@@ -1,0 +1,11 @@
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAn0LrM0rtXoXvOA8m4JqkGQ8KJR_NKgYA",
+  authDomain: "image-ai-generator-adf8c.firebaseapp.com",
+  projectId: "image-ai-generator-adf8c",
+};
+
+const app = initializeApp(firebaseConfig);
+export const auth = getAuth(app);
